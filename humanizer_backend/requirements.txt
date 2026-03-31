@@ -1,0 +1,37 @@
+# FastAPI + Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Async
+anyio==4.8.0
+httpx==0.28.1
+aiofiles==24.1.0
+
+# Database (SQLite async)
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# LLM
+langchain-core==0.3.28
+langgraph==0.2.60
+
+# NLP
+spacy==3.8.4
+sentence-transformers==3.3.1
+transformers==4.47.1
+torch==2.5.1
+
+# Utilities
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+structlog==24.4.0
+slowapi==0.1.9
+
+# CORS
+starlette==0.41.3
